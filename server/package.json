@@ -1,0 +1,19 @@
+{
+  "name": "midad-server",
+  "version": "1.0.0",
+  "description": "MIDAD Backend API",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node --watch index.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "connect-mongo": "^5.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "express-session": "^1.18.1",
+    "mongoose": "^8.18.0"
+  }
+}

@@ -1,3 +1,4 @@
+
 PROJECT TITLE:
 MIDAD – Book Discovery Platform
 
@@ -9,9 +10,10 @@ PUBLIC GITHUB REPOSITORY URL:
 https://github.com/nawalzaq66-arch/wape-team-project
 
 SUBMITTED COMMIT HASH:
-d4e1c83
+TO BE UPDATED AFTER FINAL COMMIT
+
 DEPLOYED REACT URL:
 https://midad-bdyg.onrender.com
 
 DEPLOYED API BASE URL:
-Not applicable – Milestone 1 (Frontend only)
+Pending – Backend deployment not completed yet.

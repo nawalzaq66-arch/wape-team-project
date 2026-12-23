@@ -1,8 +1,10 @@
+
 {
   "name": "midad-server",
   "version": "1.0.0",
   "description": "MIDAD Backend API",
   "main": "index.js",
+  "type": "commonjs",
   "scripts": {
     "start": "node index.js",
     "dev": "node --watch index.js"

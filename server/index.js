@@ -9,7 +9,12 @@ require("dotenv").config();
 
 const app = express();
 
-// 1. Middleware
+// 1. Trust proxy in production (Render)
+if (process.env.NODE_ENV === "production") {
+  app.set("trust proxy", 1);
+}
+
+// 2. Middleware
 app.use(cors({
   origin: process.env.CLIENT_URL,
   credentials: true
@@ -17,7 +22,7 @@ app.use(cors({
 
 app.use(express.json());
 
-// 2. Session configuration
+// 3. Session configuration
 app.use(session({
   secret: process.env.SESSION_SECRET,
   resave: false,
@@ -37,19 +42,23 @@ app.use(session({
   }
 }));
 
-// 3. Authentication Routes
+// 4. Import Routes
 const authRoutes = require("./routes/auth");
+const bookRoutes = require("./routes/books");
 
+
+// 5. Register Routes
 app.use("/api/auth", authRoutes);
+app.use("/api/books", bookRoutes);
 
-// 4. Test Route
+// 6. Test Route
 app.get("/", (req, res) => {
   res.status(200).json({
     message: "MIDAD API is running!"
   });
 });
 
-// 5. Database Connection
+// 7. Database Connection and Server Startup
 const PORT = process.env.PORT || 5000;
 
 mongoose.connect(process.env.MONGODB_URI)

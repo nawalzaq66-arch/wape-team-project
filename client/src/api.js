@@ -1,6 +1,10 @@
 
+const defaultApiUrl = import.meta.env.PROD
+  ? "https://midad-api-tafk.onrender.com"
+  : "http://localhost:5000";
+
 export const API_URL = (
-  import.meta.env.VITE_API_URL || "http://localhost:5000"
+  import.meta.env.VITE_API_URL || defaultApiUrl
 ).replace(/\/$/, "");
 
 export async function apiRequest(path, options = {}) {
@@ -26,7 +30,9 @@ export async function apiRequest(path, options = {}) {
   }
 
   if (!response.ok) {
-    throw new Error(data.message || `Request failed: ${response.status}`);
+    throw new Error(
+      data.message || `Request failed: ${response.status}`
+    );
   }
 
   return data;

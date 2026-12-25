@@ -1,6 +1,6 @@
 # Milestone 1 Self-Check — MIDAD
 
-This checklist tracks the original React SPA prototype requirements. A checked item is supported by the repository source or evidence reviewed on 25 December 2026. Items requiring a fresh manual test or Moodle action remain unchecked.
+This checklist tracks the original React SPA prototype requirements. A checked item is supported by repository source or evidence reviewed on 25 December 2026. Items requiring a fresh visual test, deployment verification, or Moodle action remain unchecked.
 
 ## A. Application structure
 
@@ -26,8 +26,8 @@ This checklist tracks the original React SPA prototype requirements. A checked i
 
 ## D. Responsive user interface
 
-- [x] Responsive styling rules are present in the client stylesheets.
-- [ ] Verify desktop, tablet, and narrow mobile layouts with no horizontal page overflow.
+- [x] Responsive styling rules and desktop/tablet/mobile breakpoints are present in the client stylesheets.
+- [ ] Visually verify desktop, tablet, and narrow mobile layouts with no horizontal page overflow.
 - [ ] Verify navigation, forms, and book cards remain usable at mobile width.
 
 ## E. Collaboration and deployment
@@ -35,8 +35,7 @@ This checklist tracks the original React SPA prototype requirements. A checked i
 - [x] A shared public GitHub repository is used: https://github.com/nawalzaq66-arch/wape-team-project
 - [x] Commit history contains identifiable contributions from both team members.
 - [x] The frontend is deployed as a Render Static Site: https://midad-bdyg.onrender.com
-- [x] The deployed client-side routes include a Render rewrite so React Router can handle direct routes.
-- [ ] Recheck the deployed site and direct refresh of all routes in a private/incognito browser before submission.
+- [ ] Verify the Render rewrite/fallback rule and test direct opening plus refresh of `/books`, `/about`, `/login`, and `/register` in a private/incognito browser.
 
 ## F. Milestone 1 submission deliverables
 

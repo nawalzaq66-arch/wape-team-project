@@ -1,55 +1,52 @@
 # Milestone 1 Self-Check — MIDAD
 
-Use this checklist to verify the original React SPA milestone. Items marked `[x]` are supported by the current source code or deployment evidence reviewed on 25 December 2026. Items marked `[ ]` still need a final manual check or submission action.
+This checklist tracks the original React SPA prototype requirements. A checked item is supported by the repository source or evidence reviewed on 25 December 2026. Items requiring a fresh manual test or Moodle action remain unchecked.
 
 ## A. Application structure
 
-- [x] React single-page application is configured with React Router.
-- [x] Main/List, Login, Registration, and About routes are defined in `client/src/App.jsx`.
-- [x] Shared navigation is implemented in `client/src/components/Header.jsx`.
-- [x] The original Login and Registration placeholders have since been upgraded to functional authentication for Milestone 2.
+- [x] The project is a React single-page application using React Router.
+- [x] Routes are defined for Home/Main, Books/List, About, Login, and Register in `client/src/App.jsx`.
+- [x] A shared navigation component is implemented in `client/src/components/Header.jsx`.
+- [x] Login and registration pages existed as placeholders for Milestone 1 and were upgraded to working forms for Milestone 2.
 
 ## B. Components and state
 
 - [x] Functional React components and hooks are used.
-- [x] Reusable components are present, including `Header` and `BookCard`.
+- [x] Reusable components include `Header` and `BookCard`.
 - [x] Book data is passed to `BookCard` through props.
-- [x] At least 10 structured mock book records are present in `client/src/data/book.js` for the Milestone 1 prototype.
+- [x] At least 10 structured local mock book records are present in `client/src/data/book.js`.
 
 ## C. Interactive data display
 
 - [x] Search supports title, author, and category.
 - [x] Sorting supports title and rating.
-- [x] Search and sorting are applied to the same displayed result set.
+- [x] Search and sorting are applied to the same result set in the Books page.
 - [x] An empty-results message is implemented.
+- [ ] Manually demonstrate that changing search and sort controls together produces the expected results.
 
 ## D. Responsive user interface
 
-- [x] The existing interface has responsive styling in the client stylesheets.
-- [x] Recheck the deployed site at desktop, tablet, and narrow mobile widths; confirm there is no horizontal overflow.
-- [x] Recheck navigation and forms at mobile width.
+- [x] Responsive styling rules are present in the client stylesheets.
+- [ ] Verify desktop, tablet, and narrow mobile layouts with no horizontal page overflow.
+- [ ] Verify navigation, forms, and book cards remain usable at mobile width.
 
-## E. Repository and deployment
+## E. Collaboration and deployment
 
-- [x] All members have meaningful commits from their own accounts.
-- [x] No `.env`, credential, or `node_modules` content is committed.
-- [x] The Render front-end URL works in a private/incognito window.
-- [x] Refreshing a routed page does not produce a 404 error.
 - [x] A shared public GitHub repository is used: https://github.com/nawalzaq66-arch/wape-team-project
-- [x] Both team members have identifiable commits in the repository history.
-- [x] `.gitignore` excludes `.env`, environment-specific secret files, and `node_modules`.
-- [x] The React application is deployed as a Render Static Site: https://midad-bdyg.onrender.com
-- [x] Open the deployed site in a private/incognito window and verify the main routes.
-- [x] Verify that refreshing each client-side route directly does not return a 404.
+- [x] Commit history contains identifiable contributions from both team members.
+- [x] The frontend is deployed as a Render Static Site: https://midad-bdyg.onrender.com
+- [x] The deployed client-side routes include a Render rewrite so React Router can handle direct routes.
+- [ ] Recheck the deployed site and direct refresh of all routes in a private/incognito browser before submission.
 
-## F. Milestone 1 submission evidence
+## F. Milestone 1 submission deliverables
 
-- [x] Create the source ZIP for the final submitted commit; exclude `.git`, all `node_modules`, secret `.env` files, and unnecessary build output.
-- [x] Open the ZIP and verify that the client and server source files are included.
-- [x] Confirm the final commit hash in `submission-links.txt` after all final repository edits.
-- [x] Confirm README setup instructions and deployed links are accurate.
-- [x] Confirm the AI-use declaration is included and accurate.
+- [x] README setup and run instructions are included and have been updated for the MERN application.
+- [x] AI-use declaration is included and updated for significant AI assistance.
+- [x] Submission links file contains the project and team information.
+- [ ] Create and inspect the final source ZIP without `.git`, `node_modules`, secret `.env` files, logs, or build output.
+- [ ] Verify the ZIP matches the repository source commit stated in `submission-links.txt`.
+- [ ] Confirm whether the Milestone 1 deliverables were submitted through Moodle; record the actual submission status.
 
-## Notes
+## Note
 
-Milestone 1 originally used local mock data. For Milestone 2, the application was extended to load the live book collection from the API, as required by the project specification.
+Milestone 1 used local mock data. Milestone 2 replaces the Books page data source with records retrieved from the Express API. The original 10-record mock dataset remains in the repository as evidence of the prototype milestone.

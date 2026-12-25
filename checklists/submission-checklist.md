@@ -32,4 +32,4 @@ Use this checklist immediately before uploading to Moodle. Do not mark an item c
 
 ## Final reminder
 
-The Milestone 2 deadline in the project specification is Wednesday, 23 December 2026, at 11:59 PM. This date has passed as of the 25 December 2026 review. Check with the instructor or course platform whether late submission or a reopened Moodle link is permitted. Do not claim Moodle submission is complete until the platform confirms it.
+The original Milestone 2 deadline in the project specification was Wednesday, 23 December 2026, at 11:59 PM. The instructor has extended the deadline to 12:00 midnight at the end of 25 December 2026 (00:00 on 26 December), as communicated by the team. Submit before the extended deadline and confirm Moodle displays a successful submission receipt.

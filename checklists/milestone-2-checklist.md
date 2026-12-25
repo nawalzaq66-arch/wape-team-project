@@ -76,7 +76,7 @@ This checklist distinguishes implementation visible in the repository from manua
 - [x] README includes the MERN technologies, local setup, environment-variable names, deployed URLs, and a contribution summary.
 - [x] AI-USE.md documents significant AI-assisted development support and affected areas.
 - [x] Milestone 1 and Milestone 2 checklists are included in `checklists/`.
-- [ ] Confirm final `submission-links.txt` commit hash after the final repository commit.
+- [x] `submission-links.txt` identifies the exact source archive commit and both deployed URLs. The links file is a separate, subsequent documentation commit.
 - [ ] Create and inspect the final source ZIP without `.git`, `node_modules`, secret `.env` files, logs, or unnecessary build output.
 - [ ] Confirm that the ZIP corresponds to the declared source commit.
 - [ ] Upload the required files through Moodle and confirm the platform reports successful submission.

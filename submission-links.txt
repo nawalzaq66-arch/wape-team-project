@@ -9,7 +9,7 @@ PUBLIC GITHUB REPOSITORY URL:
 https://github.com/nawalzaq66-arch/wape-team-project
 
 SOURCE ARCHIVE COMMIT HASH:
-44b6a4e4cd285ba26c18feb591eb771038dada88
+de8cdc53b745d8e4e70c5ed59a78509f5eca01f6
 
 DEPLOYED REACT FRONTEND URL:
 https://midad-bdyg.onrender.com
@@ -21,4 +21,4 @@ DATABASE:
 MongoDB Atlas (hosted; connection credentials are stored only in hosting environment variables).
 
 ARCHIVE NOTE:
-Download the repository ZIP for the exact source commit above. This submission-links.txt is maintained as a separate submission deliverable and was updated after that source commit. The latest README, AI-USE declaration, and self-checklists are available on the repository's current main branch.
+The source ZIP must be downloaded from the exact source commit hash above. Replace the submission-links.txt inside that archive with this finalized submission-links.txt file, which is provided separately.

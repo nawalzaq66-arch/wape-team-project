@@ -4,12 +4,13 @@ Use this checklist immediately before uploading to Moodle. Do not mark an item c
 
 ## Repository and source package
 
-- [x] Latest team changes were fetched and pulled locally.
-- [x] The latest reviewed source is on the shared `main` branch.
-- [ ] Run `git status -sb` and confirm the local branch is clean and synchronized before packaging.
+- [x] Latest reviewed source is on the shared `main` branch.
+- [x] `submission-links.txt` declares the exact source snapshot commit: `de8cdc53b745d8e4e70c5ed59a78509f5eca01f6`.
+- [ ] Run `git status -sb` locally and confirm the local branch is clean and synchronized.
 - [ ] Run a final frontend production build: `cd client; npm.cmd install; npm.cmd run build`.
-- [ ] Create the source ZIP from the declared Git commit.
+- [ ] Create the source ZIP from the declared source commit above.
 - [ ] Exclude `.git`, every `node_modules` folder, all real `.env` files, logs, and unnecessary build output.
+- [ ] Replace the ZIP's internal `submission-links.txt` with the finalized file from the current `main` branch. The source archive commit intentionally predates this separate links-file update.
 - [ ] Open the ZIP and verify that client/server source, package files, README, AI-USE, checklists, and submission links are present.
 - [ ] Confirm that no passwords, database connection strings, session secrets, or private tokens are included.
 
@@ -18,7 +19,6 @@ Use this checklist immediately before uploading to Moodle. Do not mark an item c
 - [x] README describes the MERN stack, local setup, environment variable names, deployment URLs, and contribution summary.
 - [x] AI-USE.md declares significant AI assistance and affected files/features.
 - [x] Separate Milestone 1 and Milestone 2 self-checklists are included.
-- [ ] Update `submission-links.txt` with the final declared source commit hash.
 - [ ] Verify both deployed URLs in a private/incognito browser.
 - [ ] Complete the remaining manual tests listed in the milestone checklists.
 
@@ -32,4 +32,4 @@ Use this checklist immediately before uploading to Moodle. Do not mark an item c
 
 ## Final reminder
 
-The archive must match the source commit identified in the submission links. Do not claim Moodle submission is complete until the platform confirms it.
+The Milestone 2 deadline in the project specification is Wednesday, 23 December 2026, at 11:59 PM. This date has passed as of the 25 December 2026 review. Check with the instructor or course platform whether late submission or a reopened Moodle link is permitted. Do not claim Moodle submission is complete until the platform confirms it.

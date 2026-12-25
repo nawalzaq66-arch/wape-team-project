@@ -32,7 +32,7 @@ This declaration records significant AI-assisted support used during development
   - `server/routes/books.js`
   - `server/package.json`
   - REST API, CRUD operations, registration, login/logout, sessions, and owner authorization.
-- **Review and testing:** The backend was run locally and deployed to Render. MongoDB connection and server startup were observed in Render logs. Registration, login, book retrieval, and selected create/delete and authorization scenarios were manually exercised. The checklists distinguish code-level implementation from end-to-end scenarios that still need confirmation.
+- **Review and testing:** The backend was run locally and deployed to Render. MongoDB connection and server startup were observed in Render logs. Registration, login, book retrieval, and adding a book through the deployed interface were exercised during project work. The checklists identify the remaining end-to-end edit/delete, non-owner authorization, and final deployment verification steps; deleting the test book “مكتبة منتصف الليل” directly in MongoDB Atlas was data cleanup, not a test of the application's delete flow.
 
 ## 3. Documentation, Checklists, and Deployment Support
 

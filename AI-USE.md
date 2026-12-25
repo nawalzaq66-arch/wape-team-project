@@ -1,28 +1,52 @@
 # AI Use Declaration
 
-## Entry 1 – React Development Support
+This declaration records significant AI-assisted support used during development of MIDAD. The team reviewed, adapted, and tested suggested material as part of project work. The team remains responsible for understanding, correctness, security, and maintenance of the submitted application.
 
-- **Tool used:** ChatGPT (OpenAI).
-- **Purpose:** To understand React concepts, receive code suggestions, and troubleshoot development errors during frontend implementation.
-- **Affected files or features:**
+## Tool Used
+
+- ChatGPT by OpenAI.
+
+## 1. React Frontend and Integration Support
+
+- **Purpose:** Explanation and code suggestions for React components and hooks; debugging React/Vite issues; connecting authentication and book pages to the backend API; and troubleshooting the production API URL and client-side routing.
+- **Affected files and features:**
   - `client/src/App.jsx`
+  - `client/src/api.js`
   - `client/src/components/Header.jsx`
-  - `client/src/components/BookCard.jsx`
-  - `client/src/pages/Home.jsx`
+  - `client/src/context/AuthContext.jsx`
   - `client/src/pages/Books.jsx`
-  - Book catalog, search, sorting, and navigation features.
-- **How the result was reviewed, tested, or modified:** The suggested code was reviewed, adapted to the project, and tested locally in the browser. Errors were investigated and corrected during development.
+  - `client/src/pages/Login.jsx`
+  - `client/src/pages/Register.jsx`
+  - Book search, sorting, registration, login/logout, and book management UI.
+- **Review and testing:** Suggestions were reviewed and adapted to the existing project structure. The team ran the Vite application, tested the deployed frontend, and corrected errors discovered during integration. Any remaining manual checks are listed in the milestone checklists.
 
-## Entry 2 – Documentation and Deployment Support
+## 2. Backend, Authentication, and Persistence Support
 
-- **Tool used:** ChatGPT (OpenAI).
-- **Purpose:** To assist with preparing project documentation, understanding Git and GitHub commands, and configuring the frontend deployment on Render.
-- **Affected files or features:**
+- **Purpose:** Explanation, code suggestions, and debugging support for the Express API, Mongoose models, MongoDB connection, password hashing, cookie-based session authentication, and server-side book ownership checks.
+- **Affected files and features:**
+  - `server/index.js`
+  - `server/middleware/auth.js`
+  - `server/models/Book.js`
+  - `server/models/User.js`
+  - `server/routes/auth.js`
+  - `server/routes/books.js`
+  - `server/package.json`
+  - REST API, CRUD operations, registration, login/logout, sessions, and owner authorization.
+- **Review and testing:** The backend was run locally and deployed to Render. MongoDB connection and server startup were observed in Render logs. Registration, login, book retrieval, and selected create/delete and authorization scenarios were manually exercised. The checklists distinguish code-level implementation from end-to-end scenarios that still need confirmation.
+
+## 3. Documentation, Checklists, and Deployment Support
+
+- **Purpose:** Assistance reviewing the course requirements, correcting technical descriptions, preparing setup guidance, maintaining milestone checklists, and troubleshooting Git/GitHub and Render deployment steps.
+- **Affected files and features:**
   - `README.md`
-  - Project submission documentation.
-  - Render Static Site deployment configuration.
-- **How the result was reviewed, tested, or modified:** Documentation was adapted to the actual implemented features. Deployment was tested, and the frontend was successfully published on Render.
+  - `AI-USE.md`
+  - `submission-links.txt`
+  - `checklists/milestone-1-checklist.md`
+  - `checklists/milestone-2-checklist.md`
+  - `checklists/submission-checklist.md`
+  - Render Static Site and Web Service configuration guidance.
+- **Review and testing:** Documentation was compared with the actual repository and course specification. Claims that were not supported by observed evidence were left unchecked in the self-checklists.
 
 ## Team Declaration
 
-We remain responsible for the correctness, security, and understanding of all submitted work. We can explain and modify the submitted code.
+The team understands that AI assistance does not replace responsibility for the submitted work. Both members are expected to explain their contributions and the application flow during the instructor's demonstration or code review. No passwords, database connection strings, session secrets, or other private credentials are included in this declaration.

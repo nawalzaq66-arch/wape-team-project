@@ -5,10 +5,10 @@ Use this checklist immediately before uploading to Moodle. Do not mark an item c
 ## Repository and source package
 
 - [x] Latest reviewed source is on the shared `main` branch.
-- [x] `submission-links.txt` declares the exact source snapshot commit: `de8cdc53b745d8e4e70c5ed59a78509f5eca01f6`.
+- [x] The separate `submission-links.txt` file identifies the exact source snapshot commit to archive.
 - [ ] Run `git status -sb` locally and confirm the local branch is clean and synchronized.
 - [ ] Run a final frontend production build: `cd client; npm.cmd install; npm.cmd run build`.
-- [ ] Create the source ZIP from the declared source commit above.
+- [ ] Create the source ZIP from the exact commit declared in `submission-links.txt`.
 - [ ] Exclude `.git`, every `node_modules` folder, all real `.env` files, logs, and unnecessary build output.
 - [ ] Replace the ZIP's internal `submission-links.txt` with the finalized file from the current `main` branch. The source archive commit intentionally predates this separate links-file update.
 - [ ] Open the ZIP and verify that client/server source, package files, README, AI-USE, checklists, and submission links are present.

@@ -8,11 +8,8 @@ TEAM MEMBERS:
 PUBLIC GITHUB REPOSITORY URL:
 https://github.com/nawalzaq66-arch/wape-team-project
 
-SOURCE VERSION COMMIT HASH:
-44b6a4e4cd285ba26c18feb591eb771038dada88
-
-FINAL DOCUMENTATION UPDATE COMMIT:
-794c3a8f2171ae083410298efb6897e7453e02c7
+SOURCE IMPLEMENTATION COMMIT HASH:
+1b10e5e89fff1c7b89296e0e5b904c221fb6b6a7
 
 DEPLOYED REACT FRONTEND URL:
 https://midad-bdyg.onrender.com
@@ -23,5 +20,5 @@ https://midad-api-tafk.onrender.com
 DATABASE:
 MongoDB Atlas (hosted; connection credentials are stored only in hosting environment variables).
 
-COMMIT NOTE:
-The source version hash identifies the reviewed project source baseline. The final documentation update is recorded in a subsequent commit because a commit cannot contain its own hash.
+VERSION NOTE:
+The source implementation commit above includes the functional registration implementation and the complete application source. Final README, AI-use, submission-link, and checklist refinements are recorded in subsequent commits on the shared main branch. The submitted ZIP should be downloaded from the current main branch so it includes those final documentation refinements as well.

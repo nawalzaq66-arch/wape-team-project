@@ -22,8 +22,8 @@ This checklist distinguishes implementation visible in the repository from manua
 - [x] PUT update book is implemented.
 - [x] DELETE book is implemented.
 - [x] Input checks and HTTP success/error responses are implemented.
-- [x] Render logs showed a successful connection to the hosted MongoDB database.
-- [ ] Review the live database and confirm the expected catalogue contents. The deployed Books page showed 2 records in the evidence reviewed; the original Milestone 1 mock file contains 10 records. Add/migrate the remaining catalogue entries if the team intends to preserve the full initial catalogue.
+- [x] Render logs previously showed a successful connection to the hosted MongoDB database.
+- [ ] Refresh the live Books page and query the API to confirm the final catalogue count. MongoDB Data Explorer showed 11 records immediately before the test record “مكتبة منتصف الليل” was deleted directly from Atlas; the expected count after that deletion is 10. Confirm the count rather than assuming it.
 
 ## C. Authentication and session handling
 
@@ -55,17 +55,19 @@ This checklist distinguishes implementation visible in the repository from manua
 - [x] Frontend is deployed on Render: https://midad-bdyg.onrender.com
 - [x] Backend is deployed on Render: https://midad-api-tafk.onrender.com
 - [x] Backend logs confirmed MongoDB connected and the Express server started.
-- [x] Frontend production build completed successfully with Vite.
+- [x] Frontend production build completed successfully with Vite during the earlier project checks.
 - [x] Deployed registration succeeded and displayed the signed-in user's name.
 - [x] The deployed Books page retrieved records from the API.
-- [ ] On the deployed site after a fresh login, test create, update, and delete and verify that changes persist after page refresh.
+- [x] Adding a book through the deployed interface was reported working during the project checks.
+- [ ] Test editing a book through the MIDAD interface as its owner, then refresh and verify the change persists.
+- [ ] Test deleting a book through the MIDAD interface as its owner, then refresh and verify the record is gone. The recent deletion of “مكتبة منتصف الليل” was performed directly in MongoDB Atlas for cleanup; it is not evidence that the app's DELETE button/API flow passed.
 - [ ] Test the complete flow in a private/incognito browser window.
 
 ## F. Security and configuration
 
-- [x] Database URI and session secret are intended to be supplied through environment variables.
+- [x] Database URI and session secret are supplied through environment variables in the server configuration.
 - [x] `.env.example` contains variable names/placeholders, not credentials.
-- [x] `.gitignore` excludes `.env`, environment-specific secret files, and `node_modules`.
+- [x] `.gitignore` excludes environment files and `node_modules`.
 - [x] CORS is configured for the frontend origin with credentials.
 - [x] Production cookie options and Render proxy trust are configured.
 - [ ] Before creating the ZIP, scan the selected source files to ensure no real credentials, database URIs, session secrets, or personal tokens are included.
@@ -76,9 +78,9 @@ This checklist distinguishes implementation visible in the repository from manua
 - [x] README includes the MERN technologies, local setup, environment-variable names, deployed URLs, and a contribution summary.
 - [x] AI-USE.md documents significant AI-assisted development support and affected areas.
 - [x] Milestone 1 and Milestone 2 checklists are included in `checklists/`.
-- [x] `submission-links.txt` identifies the exact source archive commit and both deployed URLs. The links file is a separate, subsequent documentation commit.
+- [x] `submission-links.txt` identifies the exact source archive commit (`de8cdc53b745d8e4e70c5ed59a78509f5eca01f6`) and both deployed URLs. The links file itself is a separate, subsequent documentation commit.
 - [ ] Create and inspect the final source ZIP without `.git`, `node_modules`, secret `.env` files, logs, or unnecessary build output.
-- [ ] Confirm that the ZIP corresponds to the declared source commit.
+- [ ] Confirm that the ZIP corresponds to the declared source commit and contains the finalized `submission-links.txt`.
 - [ ] Upload the required files through Moodle and confirm the platform reports successful submission.
 - [ ] Prepare a 7–10 minute demonstration in which both members participate and can explain their contributions.
 

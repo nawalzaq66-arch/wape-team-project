@@ -7,7 +7,7 @@
 
 ## Project Summary
 
-MIDAD is a bilingual (Arabic and English) book discovery platform. It allows readers to browse a shared catalogue, search for books by title, author, or category, and sort results by title or rating. Registered users can add books and manage only the records they own.
+MIDAD is an Arabic-first book discovery platform that supports book titles and metadata in Arabic and English. Readers can browse a shared catalogue, search for books by title, author, or category, and sort results by title or rating. Registered users can add books and manage only the records they own.
 
 The project was developed in two milestones: first as a React single-page application using local mock data, and then as a full-stack MERN application connected to a persistent MongoDB database.
 

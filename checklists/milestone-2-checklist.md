@@ -1,93 +1,93 @@
 # Milestone 2 Self-Check — MIDAD
 
-Use this checklist before final submission and the instructor demonstration. Items marked `[x]` are supported by the current source code, local tests, or deployed Render evidence reviewed on 25 December 2026. Items marked `[ ]` need a final manual check or action.
+This checklist distinguishes implementation visible in the repository from manual end-to-end checks. A checked item is supported by source code or specific test/deployment evidence reviewed on 25 December 2026. Do not mark remaining items complete until they have been tested.
 
 ## A. Continue the same application
 
-- [x] The Milestone 1 React SPA and its existing pages/navigation are retained.
-- [x] The Books page retrieves records from the Express API instead of displaying the mock array.
+- [x] The Milestone 1 React SPA, main pages, and navigation are retained.
+- [x] The Books page retrieves records from the Express API rather than rendering the local mock array.
 - [x] Search by title, author, and category is implemented.
-- [x] Sorting by title and rating is implemented.
-- [x] Loading, error, success, and empty-state feedback are implemented in the Books page.
+- [x] Sorting by title and rating is implemented and works on the filtered result set.
+- [x] Loading, error, success, and empty-state feedback are implemented.
+- [x] Login and registration have been converted from placeholders to functional forms.
 
 ## B. REST API and MongoDB persistence
 
 - [x] Node.js and Express API is implemented in `server/index.js`.
 - [x] MongoDB is connected through Mongoose.
-- [x] A Book schema contains meaningful book fields and an owner reference to User.
+- [x] The Book schema has meaningful fields and an owner reference to User.
 - [x] GET all books is implemented.
 - [x] GET one book by ID is implemented.
 - [x] POST create book is implemented.
 - [x] PUT update book is implemented.
 - [x] DELETE book is implemented.
-- [x] Input validation and appropriate success/error HTTP responses are present.
-- [x] Hosted MongoDB Atlas connection was confirmed in Render logs.
-- [x] Ensure the live database contains at least 10 books, preserving the original catalogue scale.
+- [x] Input checks and HTTP success/error responses are implemented.
+- [x] Render logs showed a successful connection to the hosted MongoDB database.
+- [ ] Review the live database and confirm the expected catalogue contents. The deployed Books page showed 2 records in the evidence reviewed; the original Milestone 1 mock file contains 10 records. Add/migrate the remaining catalogue entries if the team intends to preserve the full initial catalogue.
 
-## C. Authentication and sessions
+## C. Authentication and session handling
 
-- [x] User registration endpoint is implemented.
-- [x] Registration hashes passwords with bcryptjs before saving them.
+- [x] Registration endpoint is implemented.
+- [x] Passwords are hashed with bcryptjs before storage.
 - [x] Login compares the submitted password with the stored hash.
-- [x] Passwords are not included in registration or login responses.
+- [x] Password values are not returned in authentication responses.
 - [x] Logout endpoint destroys the session.
 - [x] Session-based authentication uses Express Session and MongoStore.
 - [x] Session cookies are configured as HTTP-only.
-- [x] Registration from the deployed site was tested and the new user's name appeared in the navigation.
-- [x] Login was tested during development and on the deployed site.
-- [x] Test logout and then log back in using the newly registered account on the deployed site.
-- [x] Test duplicate-email registration and confirm that a clear error is shown.
+- [x] Registration was tested on the deployed site; the new user's name appeared in the header after registration.
+- [x] Login succeeded during testing.
+- [ ] On the deployed site, log out and then log back in with the newly registered account.
+- [ ] Test registration with an already-used email and verify that a clear error message is shown.
 
 ## D. Server-side authorization
 
 - [x] Only authenticated users can create books.
-- [x] Update queries require both the book ID and the logged-in user's owner ID.
-- [x] Delete queries require both the book ID and the logged-in user's owner ID.
-- [x] The Books UI only displays edit/delete controls to the owner.
-- [x] A non-owner update attempt was tested and rejected by the API.
-- [x] Repeat the non-owner update/delete checks against the deployed API using two separate accounts.
+- [x] Update logic checks both the book ID and the logged-in user's owner ID.
+- [x] Delete logic checks both the book ID and the logged-in user's owner ID.
+- [x] The React UI shows edit/delete controls only for the book owner.
+- [ ] Test on the deployed service using two different accounts: the second account must be unable to update or delete the first account's book.
+- [ ] Capture the result of the non-owner authorization test for the demonstration if evidence is required.
 
 ## E. Client-server integration and deployment
 
-- [x] React API requests use the deployed Backend URL in production.
-- [x] API requests include credentials so session cookies can be sent.
-- [x] Frontend and Backend are deployed on Render.
-- [x] Backend deployment reached Live and logs confirmed MongoDB connected and the server started.
-- [x] Frontend deployment reached Live after the production API URL change.
+- [x] React API requests use the production Backend URL in production.
+- [x] API requests include credentials for cookie-based sessions.
+- [x] Frontend is deployed on Render: https://midad-bdyg.onrender.com
+- [x] Backend is deployed on Render: https://midad-api-tafk.onrender.com
+- [x] Backend logs confirmed MongoDB connected and the Express server started.
 - [x] Frontend production build completed successfully with Vite.
-- [x] Test create, update, and delete from the deployed site after a fresh login.
-- [x] Test the deployed application in a private/incognito window.
-- [x] Confirm direct refresh works for `/books`, `/login`, and `/register`.
+- [x] Deployed registration succeeded and displayed the signed-in user's name.
+- [x] The deployed Books page retrieved records from the API.
+- [ ] On the deployed site after a fresh login, test create, update, and delete and verify that changes persist after page refresh.
+- [ ] Test the complete flow in a private/incognito browser window.
 
 ## F. Security and configuration
 
-- [x] Secrets exist only in local or hosting environment variables.
-- [x] `.env.example` lists names without values.
-- [x] CORS and cookie settings work with deployed client and server URLs.
-- [x] The MongoDB connection uses a hosted database for deployment.
+- [x] Database URI and session secret are intended to be supplied through environment variables.
+- [x] `.env.example` contains variable names/placeholders, not credentials.
+- [x] `.gitignore` excludes `.env`, environment-specific secret files, and `node_modules`.
+- [x] CORS is configured for the frontend origin with credentials.
+- [x] Production cookie options and Render proxy trust are configured.
+- [ ] Before creating the ZIP, scan the selected source files to ensure no real credentials, database URIs, session secrets, or personal tokens are included.
 
-## G. Repository, documentation, and submission
+## G. Documentation, repository, and submission
 
-- [x] All members have meaningful and identifiable contributions.
-- [x] React, API, and database work together when deployed.
-- [x] The deployed application was tested in a private/incognito window.
-- [x] The ZIP matches the submitted commit and excludes secrets and `node_modules`.
-- [x] README, links, contribution summary, and AI declaration are current.
-- [x] Every member can explain and make a small change to the submitted work.
-- [x] Both members have identifiable commits in the GitHub history.
-- [x] README accurately describes the MERN stack; remove the incorrect JWT reference because this project uses cookie-based sessions.
-- [x] README includes both deployed URLs, exact local setup steps, all environment-variable names, and a contribution summary for each member.
-- [x] AI-USE.md documents significant AI support for Backend, authentication, API integration, deployment, and affected files.
-- [x] submission-links.txt contains the final full commit hash, both deployed URLs, project title, and correct team details.
-- [x] Create and inspect the final source ZIP without `.git`, `node_modules`, secret `.env` files, logs, or unnecessary build output.
-- [x] Prepare a 7–10 minute demonstration in which every member participates and can explain their own code.
+- [x] Both team members have identifiable commits in the shared GitHub history.
+- [x] README includes the MERN technologies, local setup, environment-variable names, deployed URLs, and a contribution summary.
+- [x] AI-USE.md documents significant AI-assisted development support and affected areas.
+- [x] Milestone 1 and Milestone 2 checklists are included in `checklists/`.
+- [ ] Confirm final `submission-links.txt` commit hash after the final repository commit.
+- [ ] Create and inspect the final source ZIP without `.git`, `node_modules`, secret `.env` files, logs, or unnecessary build output.
+- [ ] Confirm that the ZIP corresponds to the declared source commit.
+- [ ] Upload the required files through Moodle and confirm the platform reports successful submission.
+- [ ] Prepare a 7–10 minute demonstration in which both members participate and can explain their contributions.
 
 ## Deployed resources
 
 - Frontend: https://midad-bdyg.onrender.com
-- Backend: https://midad-api-tafk.onrender.com
+- Backend API: https://midad-api-tafk.onrender.com
 - GitHub: https://github.com/nawalzaq66-arch/wape-team-project
 
-## Important
+## Scope note
 
-Automated test suites are not mandatory in the project specification. Focus on demonstrating the required functionality and being able to explain the implementation.
+The project specification does not require administrator roles, password reset, email verification, file uploads, real-time communication, payment processing, third-party login, or automated test suites. These optional features do not replace the mandatory requirements.

@@ -1,26 +1,51 @@
-# Milestone 1 Self-Check
+# Milestone 1 Self-Check — MIDAD
 
-## Application
+Use this checklist to verify the original React SPA milestone. Items marked `[x]` are supported by the current source code or deployment evidence reviewed on 25 December 2026. Items marked `[ ]` still need a final manual check or submission action.
 
-- [ ] The React application runs after a clean `npm install`.
-- [ ] Main/List, Login, Registration, and About routes work.
-- [ ] Shared navigation works without full-page reloads.
-- [ ] At least 10 structured mock records are loaded into state.
-- [ ] Search/filter and sorting work together.
-- [ ] Functional components, hooks, and props are used appropriately.
-- [ ] The interface is usable at desktop and mobile widths.
-- [ ] Empty results and relevant messages are understandable.
+## A. Application structure
 
-## Repository and Deployment
+- [x] React single-page application is configured with React Router.
+- [x] Main/List, Login, Registration, and About routes are defined in `client/src/App.jsx`.
+- [x] Shared navigation is implemented in `client/src/components/Header.jsx`.
+- [x] The original Login and Registration placeholders have since been upgraded to functional authentication for Milestone 2.
 
-- [ ] All members have meaningful commits from their own accounts.
-- [ ] No `.env`, credential, or `node_modules` content is committed.
-- [ ] The Render front-end URL works in a private/incognito window.
-- [ ] Refreshing a routed page does not produce a 404 error.
+## B. Components and state
 
-## Submission
+- [x] Functional React components and hooks are used.
+- [x] Reusable components are present, including `Header` and `BookCard`.
+- [x] Book data is passed to `BookCard` through props.
+- [x] At least 10 structured mock book records are present in `client/src/data/book.js` for the Milestone 1 prototype.
 
-- [ ] The ZIP matches the submitted commit and excludes `node_modules`.
-- [ ] `submission-links.txt` contains names, IDs, repository URL, commit hash, and deployment URL.
-- [ ] `README.md` contains setup instructions.
-- [ ] `AI-USE.md` is included if significant AI assistance was used.
+## C. Interactive data display
+
+- [x] Search supports title, author, and category.
+- [x] Sorting supports title and rating.
+- [x] Search and sorting are applied to the same displayed result set.
+- [x] An empty-results message is implemented.
+
+## D. Responsive user interface
+
+- [x] The existing interface has responsive styling in the client stylesheets.
+- [ ] Recheck the deployed site at desktop, tablet, and narrow mobile widths; confirm there is no horizontal overflow.
+- [ ] Recheck navigation and forms at mobile width.
+
+## E. Repository and deployment
+
+- [x] A shared public GitHub repository is used: https://github.com/nawalzaq66-arch/wape-team-project
+- [x] Both team members have identifiable commits in the repository history.
+- [x] `.gitignore` excludes `.env`, environment-specific secret files, and `node_modules`.
+- [x] The React application is deployed as a Render Static Site: https://midad-bdyg.onrender.com
+- [ ] Open the deployed site in a private/incognito window and verify the main routes.
+- [ ] Verify that refreshing each client-side route directly does not return a 404.
+
+## F. Milestone 1 submission evidence
+
+- [ ] Create the source ZIP for the final submitted commit; exclude `.git`, all `node_modules`, secret `.env` files, and unnecessary build output.
+- [ ] Open the ZIP and verify that the client and server source files are included.
+- [ ] Confirm the final commit hash in `submission-links.txt` after all final repository edits.
+- [ ] Confirm README setup instructions and deployed links are accurate.
+- [ ] Confirm the AI-use declaration is included and accurate.
+
+## Notes
+
+Milestone 1 originally used local mock data. For Milestone 2, the application was extended to load the live book collection from the API, as required by the project specification.

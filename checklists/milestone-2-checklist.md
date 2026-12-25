@@ -23,7 +23,7 @@ This checklist distinguishes implementation visible in the repository from manua
 - [x] DELETE book is implemented.
 - [x] Input checks and HTTP success/error responses are implemented.
 - [x] Render logs previously showed a successful connection to the hosted MongoDB database.
-- [ ] Refresh the live Books page and query the API to confirm the final catalogue count. MongoDB Data Explorer showed 11 records immediately before the test record “مكتبة منتصف الليل” was deleted directly from Atlas; the expected count after that deletion is 10. Confirm the count rather than assuming it.
+- [ ] Refresh the live Books page and query the API to confirm the final catalogue count. MongoDB Data Explorer showed 11 records immediately before the test record “مكتبة منتصف الليل” was deleted directly from Atlas. Since that one record was removed, the expected count is 10; confirm the final count on the deployed Books page/API before submission.
 
 ## C. Authentication and session handling
 

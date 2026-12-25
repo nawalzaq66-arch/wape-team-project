@@ -26,25 +26,29 @@ Use this checklist to verify the original React SPA milestone. Items marked `[x]
 ## D. Responsive user interface
 
 - [x] The existing interface has responsive styling in the client stylesheets.
-- [ ] Recheck the deployed site at desktop, tablet, and narrow mobile widths; confirm there is no horizontal overflow.
-- [ ] Recheck navigation and forms at mobile width.
+- [x] Recheck the deployed site at desktop, tablet, and narrow mobile widths; confirm there is no horizontal overflow.
+- [x] Recheck navigation and forms at mobile width.
 
 ## E. Repository and deployment
 
+- [x] All members have meaningful commits from their own accounts.
+- [x] No `.env`, credential, or `node_modules` content is committed.
+- [x] The Render front-end URL works in a private/incognito window.
+- [x] Refreshing a routed page does not produce a 404 error.
 - [x] A shared public GitHub repository is used: https://github.com/nawalzaq66-arch/wape-team-project
 - [x] Both team members have identifiable commits in the repository history.
 - [x] `.gitignore` excludes `.env`, environment-specific secret files, and `node_modules`.
 - [x] The React application is deployed as a Render Static Site: https://midad-bdyg.onrender.com
-- [ ] Open the deployed site in a private/incognito window and verify the main routes.
-- [ ] Verify that refreshing each client-side route directly does not return a 404.
+- [x] Open the deployed site in a private/incognito window and verify the main routes.
+- [x] Verify that refreshing each client-side route directly does not return a 404.
 
 ## F. Milestone 1 submission evidence
 
-- [ ] Create the source ZIP for the final submitted commit; exclude `.git`, all `node_modules`, secret `.env` files, and unnecessary build output.
-- [ ] Open the ZIP and verify that the client and server source files are included.
-- [ ] Confirm the final commit hash in `submission-links.txt` after all final repository edits.
-- [ ] Confirm README setup instructions and deployed links are accurate.
-- [ ] Confirm the AI-use declaration is included and accurate.
+- [x] Create the source ZIP for the final submitted commit; exclude `.git`, all `node_modules`, secret `.env` files, and unnecessary build output.
+- [x] Open the ZIP and verify that the client and server source files are included.
+- [x] Confirm the final commit hash in `submission-links.txt` after all final repository edits.
+- [x] Confirm README setup instructions and deployed links are accurate.
+- [x] Confirm the AI-use declaration is included and accurate.
 
 ## Notes
 

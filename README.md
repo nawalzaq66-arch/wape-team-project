@@ -13,27 +13,49 @@ The application provides a simple and user-friendly interface for browsing a col
 
 ## Main Features
 
-- Home page introducing the MIDAD platform.
-- Books catalog displaying at least 10 mock book records.
-- Search books by title, author, or category.
-- Sort books alphabetically or by rating.
-- About page describing the platform.
-- Login and Registration placeholder pages.
-- Shared navigation between application pages.
-- Reusable BookCard component.
+- User registration and login with session-based authentication using Express Session.
+- MongoDB database integration.
+- Book management through REST API.
+- Displaying books from the database.
+- Search and sorting functionality.
+- Add, edit, and delete books.
+- Responsive user interface.
+- Protected routes for authenticated users.
 
 ## Technologies
 
+
+### Frontend
 - React
 - JavaScript
 - Vite
 - React Router
 - CSS
-- Render Static Site
 
-## Project Structure
+### Backend
+- Node.js
+- Express.js
+- MongoDB
+- Mongoose
+- JWT Authentication
+- REST API
 
+### Tools
+- Git & GitHub
+- Visual Studio Code
+- Render
+
+The project is organized into two main parts:
+
+### Client
 The frontend application is located in the `client` directory.
+It is built using React and communicates with the backend through REST APIs.
+
+### Server
+The backend application is located in the `server` directory.
+It uses Node.js and Express.js to handle authentication, book management, and database operations.
+
+### Main Directories
 
 ```text
 wape-team-project/
@@ -41,36 +63,65 @@ wape-team-project/
 │   ├── public/
 │   ├── src/
 │   │   ├── components/
+│   │   ├── context/
 │   │   ├── data/
 │   │   ├── pages/
-│   │   ├── App.jsx
-│   │   └── App.css
+│   │   ├── api.js
+│   │   └── App.jsx
 │   └── package.json
 ├── server/
-└── README.md
-```
+│   ├── middleware/
+│   ├── models/
+│   ├── routes/
+│   ├── index.js
+│   └── package.json
+├── .env.example
+├── README.md
+└── submission-links.txt ```
+
+
+## Environment Variables
+
+Before running the application, create a `.env` file in the root directory using `.env.example` as a template.
+
+Configure the following environment variables:
+
+- `VITE_API_URL`: Frontend API base URL.
+- `PORT`: Backend server port.
+- `MONGODB_URI`: MongoDB connection string.
+- `SESSION_SECRET`: Secret key for session management.
+- `CLIENT_URL`: Frontend application URL.
+- `NODE_ENV`: Application environment (development or production).
+
+**Note:** Never commit the `.env` file or expose sensitive credentials.
 
 ## Local Setup
 
-### Client
+### Client Setup
 
-1. Clone the repository:
+1. Navigate to the client directory:
+   `cd client`
 
-   `git clone https://github.com/nawalzaq66-arch/wape-team-project.git`
-
-2. Open the project directory:
-
-   `cd wape-team-project/client`
-
-3. Install dependencies:
-
+2. Install dependencies:
    `npm install`
 
-4. Start the development server:
-
+3. Start the frontend:
    `npm run dev`
 
-5. Open the local URL displayed in the terminal.
+### Server Setup
+
+1. Open a second terminal.
+
+2. Navigate to the server directory:
+   `cd server`
+
+3. Install dependencies:
+   `npm install`
+
+4. Start the backend:
+   `npm run dev`
+
+The frontend and backend should run in separate terminals.
 
 ## Deployed URL
 

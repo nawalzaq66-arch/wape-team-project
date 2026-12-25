@@ -16,4 +16,4 @@ DEPLOYED REACT URL:
 https://midad-bdyg.onrender.com
 
 DEPLOYED API BASE URL:
-Pending – Backend deployment not completed yet.
+https://midad-api-tafk.onrender.com
